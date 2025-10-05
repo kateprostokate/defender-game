@@ -1,0 +1,34 @@
+{
+  "name": "defender-game",
+  "version": "1.0.0",
+  "description": "Browser based game",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "babel src -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kateprostokate/defender-game.git"
+  },
+  "keywords": [
+    "game"
+  ],
+  "author": "kateprostokate",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kateprostokate/defender-game/issues"
+  },
+  "homepage": "https://github.com/kateprostokate/defender-game#readme",
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "@eslint/js": "^9.36.0",
+    "eslint": "^8.57.1",
+    "globals": "^16.4.0"
+  },
+  "dependencies": {
+    "core-js": "^3.45.1"
+  }
+}
